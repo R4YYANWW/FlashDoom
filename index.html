@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashDoom</title>
 
+  <link rel="stylesheet" href="./src/style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="hud">
+    <div id="brand">FLASH<span>DOOM</span></div>
+    <div id="day">DAY 1</div>
+
+    <div id="crosshair">+</div>
+
+    <div id="controls">
+      <b>CONTROLS</b>
+      <span>W A S D — Move</span>
+      <span>SPACE — Jump</span>
+      <span>LEFT CLICK — Break</span>
+      <span>RIGHT CLICK — Place</span>
+      <span>1–5 — Select block</span>
+      <span>ESC — Pause</span>
+    </div>
+
+    <div id="hotbar">
+      <button class="slot selected" data-slot="0"><span class="block grass"></span>1</button>
+      <button class="slot" data-slot="1"><span class="block dirt"></span>2</button>
+      <button class="slot" data-slot="2"><span class="block stone"></span>3</button>
+      <button class="slot" data-slot="3"><span class="block wood"></span>4</button>
+      <button class="slot" data-slot="4"><span class="block leaves"></span>5</button>
+    </div>
+
+    <div id="message">Welcome to FlashDoom!</div>
+  </div>
+
+  <div id="start-screen">
+    <div class="panel">
+      <h1>FLASH<span>DOOM</span></h1>
+      <p>Explore. Collect. Build. Survive.</p>
+      <button id="play">PLAY WORLD</button>
+      <small>Best played on a computer.</small>
+    </div>
+  </div>
+
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
