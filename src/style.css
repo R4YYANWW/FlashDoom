@@ -1,1 +1,193 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #83c9e8;
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  color: white;
+  pointer-events: none;
+  text-shadow: 1px 2px 4px #000;
+}
+
+#brand {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#brand span,
+h1 span {
+  color: #8df45a;
+}
+
+#day {
+  position: absolute;
+  top: 58px;
+  left: 22px;
+  background: #14202bbd;
+  padding: 7px 12px;
+  border-radius: 5px;
+}
+
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+}
+
+#controls {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  background: #14202bbd;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+#controls b {
+  color: #8df45a;
+  margin-bottom: 4px;
+}
+
+#hotbar {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 7px;
+  padding: 8px;
+  background: #101923bb;
+  border: 2px solid #ffffff99;
+  border-radius: 8px;
+}
+
+.slot {
+  width: 53px;
+  height: 53px;
+  border: 2px solid #ffffff77;
+  background: #ffffff22;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  pointer-events: auto;
+}
+
+.slot.selected {
+  border: 3px solid #aaff70;
+  transform: translateY(-4px);
+}
+
+.block {
+  display: block;
+  width: 25px;
+  height: 25px;
+  margin: 0 auto 3px;
+  border: 2px solid #0004;
+}
+
+.grass { background: #65b94b; }
+.dirt { background: #93613d; }
+.stone { background: #92999b; }
+.wood { background: #a8753e; }
+.leaves { background: #348d42; }
+
+#message {
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 7px 14px;
+  border-radius: 5px;
+  background: #10192399;
+  white-space: nowrap;
+}
+
+#start-screen {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #07131bc9;
+}
+
+.panel {
+  width: min(440px, 90%);
+  padding: 40px 25px;
+  text-align: center;
+  border: 1px solid #ffffff55;
+  border-radius: 15px;
+  background: #14202b;
+  color: white;
+}
+
+h1 {
+  font-size: 55px;
+  margin: 0 0 12px;
+  letter-spacing: 3px;
+}
+
+.panel p {
+  color: #d0dada;
+  font-size: 18px;
+}
+
+#play {
+  margin: 20px 0;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 6px;
+  background: #8df45a;
+  color: #142017;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#play:hover {
+  background: #aaff78;
+}
+
+.panel small {
+  display: block;
+  color: #9eacb4;
+}
+
+@media (max-width: 600px) {
+  #controls {
+    top: auto;
+    bottom: 100px;
+    right: 8px;
+    font-size: 10px;
+  }
+
+  .slot {
+    width: 44px;
+    height: 48px;
+  }
+}
